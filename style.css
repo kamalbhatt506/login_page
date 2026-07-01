@@ -1,0 +1,130 @@
+/* ===== Body Background ===== */
+body{
+    margin: 0;
+    font-family: Arial;
+    background: linear-gradient(135deg,#4b6cb7,#182848);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* ===== Main Container ===== */
+.container{
+    text-align: center;
+}
+
+/* ===== Login Box ===== */
+.login-box{
+    background: #fff;
+    padding: 25px;
+    width: 300px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+}
+
+/* ===== Profile Icon ===== */
+.profile{
+    background: #3b5998;
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    margin: -50px auto 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.profile i{
+    color: white;
+    font-size: 30px;
+}
+
+/* ===== Heading ===== */
+h2{
+    margin-bottom: 15px;
+}
+
+/* ===== Input Box ===== */
+.input-box{
+    display: flex;
+    align-items: center;
+    background: #f1f1f1;
+    margin: 10px 0;
+    padding: 8px;
+    border-radius: 8px;
+}
+
+.input-box i{
+    margin-right: 10px;
+    color: #555;
+}
+
+.input-box input{
+    border: none;
+    outline: none;
+    background: transparent;
+    width: 100%;
+}
+
+/* ===== Button ===== */
+button{
+    width: 100%;
+    padding: 10px;
+    background: linear-gradient(to right,#4b6cb7,#182848);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    margin-top: 10px;
+    cursor: pointer;
+}
+
+/* ===== Forgot Text ===== */
+.forgot{
+    margin-top: 10px;
+    font-size: 13px;
+}
+
+/* ===== OR Section ===== */
+.or{
+    margin: 15px 0;
+    position: relative;
+}
+
+.or span{
+    background: #fff;
+    padding: 0 10px;
+}
+
+.or::before{
+    content: "";
+    height: 1px;
+    width: 100%;
+    background: #ccc;
+    position: absolute;
+    top: 50%;
+    left: 0;
+    z-index: -1;
+}
+
+/* ===== Social Icons ===== */
+.social i{
+    font-size: 20px;
+    margin: 10px;
+    cursor: pointer;
+}
+
+.social .fa-google{
+    color: red;
+}
+
+.social .fa-facebook-f{
+    color: #3b5998;
+}
+
+/* ===== Signup Text ===== */
+.signup{
+    color: white;
+    margin-top: 10px;
+    cursor: pointer;
+}
